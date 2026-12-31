@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080d1c">
+  <title>Somewhere, I'd Still Find You — Vismay & Avani</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="topline"><span>V <i>×</i> A</span><span>A LITTLE FILM ABOUT TWO PEOPLE</span></div>
+  <main>
+    <section class="scene hero active" id="opening">
+      <canvas id="universe"></canvas>
+      <div class="hero-copy">
+        <p class="eyebrow reveal">FOR AVANI · FROM VISMAY</p>
+        <h1 class="reveal delay-1">Somewhere,<br><em>I'd still find you.</em></h1>
+        <p class="sub reveal delay-2">A small universe. A story that started with a sunflower.</p>
+        <button class="text-button reveal delay-3" id="begin">ENTER OUR LITTLE UNIVERSE <span>↗</span></button>
+      </div>
+      <div class="scroll-note">A STORY IN FIVE LITTLE SCENES <span>↓</span></div>
+    </section>
+
+    <section class="scene chapter" id="sunflower">
+      <div class="chapter-inner">
+        <p class="eyebrow">01 — THE FIRST HELLO</p>
+        <h2>It started with<br><em>a sunflower.</em></h2>
+        <p class="chapter-intro">November 21, 2026. A like on a picture. A message the next day. And a question I didn't know would become our beginning.</p>
+        <div class="chat-card">
+          <div class="chat-date">NOVEMBER 22, 2026</div>
+          <div class="bubble me">You like sunflower?</div>
+          <div class="bubble her">Yes</div>
+          <div class="bubble me">There's a tragedy with flowers!!!</div>
+          <div class="bubble her">Idk</div>
+          <div class="bubble me final-line">They die right after someone appreciates their beauty.</div>
+          <p class="chat-foot">I didn't know then how much I'd want to keep finding reasons to make you smile.</p>
+        </div>
+        <button class="continue" data-next="instagram">AND THEN WE KEPT TALKING <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="scene chapter split" id="instagram">
+      <div class="split-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="tiny-star">·</div><div class="ig-mark">in</div></div>
+      <div class="chapter-inner">
+        <p class="eyebrow">02 — A LITTLE CLOSER</p>
+        <h2>From Hinge<br>to <em>Instagram.</em></h2>
+        <p class="chapter-intro">Somewhere between messages and little pieces of our days, I started noticing you.</p>
+        <div class="love-note">
+          <p>I liked your attitude towards life. How expressive you are. How you can handle things, and still somehow make me want to take care of you.</p>
+          <p>Not because I think you need someone to fight your battles. Because I want to be someone you can rest beside when the world gets loud.</p>
+        </div>
+        <button class="continue" data-next="dumas">TAKE ME TO DECEMBER 19 <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="scene chapter dumas" id="dumas">
+      <div class="night-water"></div>
+      <div class="chapter-inner">
+        <p class="eyebrow">03 — SURAT · DECEMBER 19, 2026</p>
+        <h2>And then,<br><em>I met you.</em></h2>
+        <p class="chapter-intro">Dumas Road. The kind of evening that stays with you long after it ends.</p>
+        <div class="photo-frame">
+          <img src="assets/our-moment.jpeg" alt="Vismay and Avani sharing a kiss">
+          <span class="photo-caption">A moment I wish I could keep inside a little glass universe.</span>
+        </div>
+        <p class="heart-line">That rush in my heart. Those eyes. And the thought that I'd love to see them every morning, every evening, every goodnight.</p>
+        <button class="continue" data-next="letter">THERE'S SOMETHING I WANT YOU TO KNOW <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="scene chapter letter-scene" id="letter">
+      <div class="letter-glow"></div>
+      <div class="chapter-inner letter-inner">
+        <p class="eyebrow">04 — A LETTER, JUST FOR YOU</p>
+        <h2>Avani, if I could<br><em>choose a thousand times…</em></h2>
+        <div class="letter">
+          <p>I'd still choose the version of the universe where I ask you about sunflowers.</p>
+          <p>I'd choose the conversations that got longer, the little things I learned about you, and that December evening when a person on my screen became someone right in front of me.</p>
+          <p>I don't know every page of our story yet. But I know I'd like to write them with you — with patience, laughter, honesty, silly moments, and a kind of care that feels like home.</p>
+          <p>I want to be there for the ordinary days, not just the cinematic ones. To cheer for you, listen to you, look after you, and keep choosing you.</p>
+          <p class="signoff">With all my heart,<br><em>Vismay</em></p>
+        </div>
+        <button class="continue gold" data-next="finale">ONE LAST THING… <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="scene finale" id="finale">
+      <canvas id="flowers"></canvas>
+      <div class="final-copy">
+        <p class="eyebrow">05 — OUR LITTLE UNIVERSE</p>
+        <h2>Two sunflowers.<br><em>One sky.</em></h2>
+        <p class="final-message">You once said yes to a sunflower.<br>So here's one for you, and one for me.</p>
+        <p class="names">VISMAY <span>·</span> AVANI</p>
+        <div class="proposal" id="proposal">
+          <p>Avani, I love you.</p>
+          <h3>I want to make this official.<br><em>Will you be mine?</em></h3>
+          <div class="answer-buttons">
+            <button id="yes">YES, VISMAY —</button>
+            <button id="also">I HAVE SOMETHING TO SAY…</button>
+          </div>
+          <p class="answer-note" id="answer-note">No rush. This moment is yours.</p>
+        </div>
+        <button class="music-toggle" id="music">PLAY OUR SONG</button>
+        <div class="music-frame" id="music-frame" aria-hidden="true">
+          <iframe title="I Love You So by The Walters" src="https://open.spotify.com/embed/track/1175r6ZmkUjX8dRJLz9Ohk?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+        <button class="replay" id="replay">↺ WATCH OUR STORY AGAIN</button>
+      </div>
+    </section>
+  </main>
+  <div class="progress"><span id="progress-bar"></span></div>
+  <div class="sound-hint" id="sound-hint">Best experienced with sound on · laptop recommended</div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
